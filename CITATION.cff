@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper listed under preferred-citation."
+type: software
+title: "Replication package for: Percentile and Percentile-t Bootstrap Confidence Intervals: A Practical Comparison"
+authors:
+  - family-names: Elias
+    given-names: Christopher J.
+    affiliation: Eastern Michigan University
+repository-code: "https://github.com/celias456/elias-2015-bootstrap-confidence-intervals"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Percentile and Percentile-t Bootstrap Confidence Intervals: A Practical Comparison"
+  authors:
+    - family-names: Elias
+      given-names: Christopher J.
+  journal: "Journal of Econometric Methods"
+  volume: 4
+  issue: 1
+  start: 153
+  end: 161
+  year: 2015
+  doi: "10.1515/jem-2013-0015"

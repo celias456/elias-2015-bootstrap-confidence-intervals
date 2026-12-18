@@ -16,7 +16,7 @@ m = 1000; %Number of monte carlo repititions
 ninv = 1/n;
 
 stream = RandStream('mt19937ar','Seed',seedstate);
-RandStream.setDefaultStream(stream);
+RandStream.setGlobalStream(stream);
 
 Beta = [1;1];  %True value of beta
 k = length(Beta); %Determine the number of independent variables in the model
