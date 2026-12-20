@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper listed under preferred-citation."
 type: software
-title: "Replication package for: Percentile and Percentile-t Bootstrap Confidence Intervals: A Practical Comparison"
+title: "Code for: Percentile and Percentile-t Bootstrap Confidence Intervals: A Practical Comparison"
 authors:
   - family-names: Elias
     given-names: Christopher J.
