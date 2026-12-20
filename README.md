@@ -4,6 +4,8 @@ This repository contains the code and simulation results for:
 
 > Elias, Christopher J. (2015). "Percentile and Percentile-*t* Bootstrap Confidence Intervals: A Practical Comparison." *Journal of Econometric Methods*, 4(1), 153–161. https://doi.org/10.1515/jem-2013-0015
 
+This package is archived at Harvard Dataverse: https://doi.org/10.7910/DVN/E3DF4T. The archive holds the content of this repository at tag `v1.1.0`.
+
 The paper is a Monte Carlo study comparing the empirical coverage of asymptotic, bootstrap percentile, equal-tailed percentile-*t* and symmetric percentile-*t* confidence intervals, using the XY (pairs) and wild bootstrap, in a heteroscedastic linear model and a heteroscedastic random effects panel model.
 
 ## Requirements
@@ -92,6 +94,7 @@ The other 113 rows of the results files were not re-run.
 ## Versions
 
 - **v1.0.0** is the code as it was when the paper was published.
+- **v1.1.0** is the replication package as archived at Harvard Dataverse: https://doi.org/10.7910/DVN/E3DF4T.
 - Changes since v1.0.0:
   - `RandStream.setDefaultStream` was replaced with `RandStream.setGlobalStream` in the two main scripts. The original call was removed from MATLAB and stops the scripts in current releases. The seed and generator are unchanged.
   - Editor backup files (`*.m~`) were removed.
