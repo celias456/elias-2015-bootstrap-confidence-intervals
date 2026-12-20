@@ -8,7 +8,6 @@ authors:
     affiliation: Eastern Michigan University
 repository-code: "https://github.com/celias456/elias-2015-bootstrap-confidence-intervals"
 license: MIT
-doi: "10.7910/DVN/E3DF4T"
 preferred-citation:
   type: article
   title: "Percentile and Percentile-t Bootstrap Confidence Intervals: A Practical Comparison"
